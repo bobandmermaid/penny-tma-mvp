@@ -1,0 +1,6 @@
+@font-face {
+  font-family: 'TT Rounds Neue Cond';
+  src: url("../app/media/fonts/TTRoundsNeue-CondBold.woff2") format("woff2"), url("../app/media/fonts/TTRoundsNeue-CondBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
