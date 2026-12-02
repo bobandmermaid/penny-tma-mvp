@@ -98,10 +98,10 @@
           cordName: 'черный',
           neck: 0,
 
-          name: 'Иванк',
+          name: 'Василий',
           nameType: '2',
           prephone: '+7',
-          phone: '734•637•63•76',
+          phone: '999•637•63•76',
           prephone2: '+7',
           phone2: '',
           text: ''
